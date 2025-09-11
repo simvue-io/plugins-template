@@ -21,8 +21,6 @@ This is a template repository which allows you to quickly create new Plugins whi
 
 <h3 align="center">
  <a href="https://simvue.io"><b>Website</b></a>
-  •
-  <a href="https://docs.simvue.io"><b>Documentation</b></a>
 </h3>
 
 ## How to use this template
